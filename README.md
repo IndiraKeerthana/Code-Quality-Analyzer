@@ -98,7 +98,7 @@ Generated using an internal HTML template:
 
 #  **Project Structure**
 
-
+```
 CodeQualityAnalyzer/
 │
 ├── src/
@@ -115,7 +115,7 @@ CodeQualityAnalyzer/
 │
 └── lib/
       └── javafx jars
-
+```
 
 
 # **Technologies Used**
