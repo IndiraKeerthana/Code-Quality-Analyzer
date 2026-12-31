@@ -82,7 +82,7 @@ javac -d out src/application/CodeMetrics.java src/application/MetricsAnalyzer.ja
 java -cp out application.AnalyzerSmokeTest
 ```
 
-These checks cover metric count, simple code analysis, line-ending consistency and score bounds. They are not a substitute for full parser accuracy or GUI testing. The core smoke test passed locally with the Java 21 compiler; the JavaFX GUI was not exercised.
+These checks cover metric count, simple code analysis, line-ending consistency and score bounds. They are not a substitute for full parser accuracy or GUI testing. The core smoke test passed locally with the Java 21 compiler and in the [GitHub Actions workflow](https://github.com/IndiraKeerthana/Code-Quality-Analyzer/actions/workflows/core-tests.yml). The JavaFX GUI was not exercised. Generated Eclipse `bin/` output is ignored; Eclipse recreates it when building.
 
 ## Planned improvements
 
